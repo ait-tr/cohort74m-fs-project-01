@@ -1,7 +1,7 @@
 import { useState } from "react";
 import Button from "../ui/Button/Button";
 import style from "./Counter.module.css";
-import "./index.css";
+
 
 function Counter() {
   const [count, setCount] = useState<number>(0);
