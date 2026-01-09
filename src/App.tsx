@@ -1,8 +1,18 @@
 import "./App.css";
 import Counter from "./components/Counter/Counter";
 import Goodbye from "./components/Goodbye/Goodbye";
+import IdealWeightCalculator from "./components/IdealWeightCalculator/IdealWeightCalculator";
+import ProfileCard from "./components/ProfileCard/ProfileCard";
+import Tool from "./components/Tool/Tool";
 
 function App() {
+  const johnDawson = {
+    avatar:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7x7RFFT8-4WY26mVJxhk5lvmoTIhb_0NzAQ&s",
+    name: "John Dawson",
+    description: "Full Stack Dev",
+  };
+
   return (
     <>
       <p className="heading">Hello, World!</p>
@@ -15,6 +25,10 @@ function App() {
 
       <Counter />
       <Counter />
+
+      <Tool />
+      <IdealWeightCalculator />
+      <ProfileCard {...johnDawson} />
     </>
   );
 }
