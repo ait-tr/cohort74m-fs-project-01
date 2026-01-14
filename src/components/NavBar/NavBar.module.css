@@ -18,3 +18,7 @@
 .link:hover {
   color: darkslateblue;
 }
+
+.active {
+  color: darkgoldenrod;
+}
