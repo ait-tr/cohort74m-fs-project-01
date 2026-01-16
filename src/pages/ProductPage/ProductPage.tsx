@@ -3,6 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import type Product from "../../types/Product";
 
 export default function ProductPage() {
+  // /products/:id in AppRoutes
   const { id } = useParams();
   const [product, setProduct] = useState<Product | undefined>(undefined);
 
@@ -11,6 +12,7 @@ export default function ProductPage() {
     const productRes = await res.json();
     setProduct(productRes);
   }
+
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect
     fetchProduct(id);
@@ -21,7 +23,7 @@ export default function ProductPage() {
       ProductPage
       <p>{product?.title}</p>
       <img src={product?.images[0]} alt={product?.title} />
-      <Link to={"/"} >Back to home</Link>
+      <Link to={"/"}>Back to home</Link>
     </div>
   );
 }
