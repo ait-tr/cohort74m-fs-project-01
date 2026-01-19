@@ -34,6 +34,10 @@ export default function NavBar() {
         Users
       </NavLink>
 
+      <NavLink to={R.CREATE_CATEGORY} className={navLinkClass}>
+        Create Category
+      </NavLink>
+
       <NavLink to={R.SIGNIN} className={navLinkClass}>
         Sign In
       </NavLink>

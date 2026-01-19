@@ -20,6 +20,8 @@ import { ROUTES as R } from "../shared/routes";
 import UserPage from "../pages/UserPage/UserPage";
 import Signup from "../pages/Signup/Signup";
 import Signin from "../pages/Signin/Signin";
+import CreateCategory from "../pages/CreateCategory/CreateCategory";
+import Parent from "../components/Family/Parent";
 
 export default function AppRoutes() {
   return (
@@ -44,6 +46,8 @@ export default function AppRoutes() {
         <Route path={R.USER(":id")} element={<UserPage />} />
         <Route path={R.SIGNUP} element={<Signup />} />
         <Route path={R.SIGNIN} element={<Signin />} />
+        <Route path={R.CREATE_CATEGORY} element={<CreateCategory />} />
+        <Route path={"/parent"} element={<Parent />} />
       </Route>
 
       <Route path={R.NOT_FOUND} element={<NotFound />} />
